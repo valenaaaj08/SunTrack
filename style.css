@@ -1,0 +1,262 @@
+/*Estilos Generales*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Implementacion de fuente*/
+@font-face {
+  font-family: 'Fuente'; 
+  src: url('fuente/StackSansText-VariableFont_wght.ttf') format('truetype');
+}
+
+body {
+  font-family: 'Fuente', sans-serif;
+  background-color: #f3f4f6; 
+  color: #1f2937; 
+  line-height: 1.6;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; 
+}
+
+.logo-img {
+  width: 50px;      
+  height: auto;
+  border-radius: 50%;      
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/*Encabezado*/
+.encabezado {
+  background-color: #1e3a8a; 
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: bold;
+}
+
+.menu {
+  margin-top: 0.5rem;
+}
+
+.menu a {
+  color: #e0e7ff; 
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+}
+
+.menu a:hover,
+.menu a.activo {
+  border-bottom: 2px solid #93c5fd; 
+}
+
+/*Inicio*/
+.inicio {
+  background-color: #e0e7ff; 
+  padding: 2rem 0;
+}
+
+.inicio-flex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  text-align: center;
+}
+
+.inicio h2{
+  color: #1e3a8a; 
+}
+
+.imagen-principal {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.boton {
+  display: inline-block;
+  background-color: #2563eb; 
+  color: #fff;
+  padding: 0.7rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+  transition: background 0.3s;
+}
+
+.boton:hover {
+  background-color: #1e40af; 
+}
+
+/*Ventajas incio*/
+.ventajas {
+  margin: 2rem auto;
+  text-align: center;
+  width: 90%;
+  max-width: 1100px;
+}
+
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.tarjetas article {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-top: 4px solid #3b82f6; 
+}
+
+/*Inforacion adicional*/
+.info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.info div {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  flex: 1 1 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-left: 4px solid #3b82f6;
+}
+
+/*Catalogo*/
+.catalogo {
+  text-align: center;
+  margin: 2rem auto;
+}
+
+.catalogo h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #1e3a8a;
+}
+
+.catalogo-productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.catalogo-productos article {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 1rem;
+  width: 250px;
+}
+
+.catalogo-productos img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+}
+
+
+/*Quienes somos*/
+.quienes {
+  text-align: center;
+  padding: 2rem 0;        
+  font-size: 1.1rem;       
+}
+
+.quienes h2 {
+  font-size: 1.8rem;    
+  margin-bottom: 1rem;
+  color: #1e3a8a;          
+}
+
+.quienes p {
+  max-width: 800px;        
+  margin: 0 auto 1.5rem auto;
+  line-height: 1.8;
+}
+
+.quienes img {
+  width: 60%;            
+  max-width: 450px;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin: 1rem auto;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/*Contacto*/
+.contacto {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.formulario input,
+.formulario textarea {
+  padding: 0.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+}
+
+.datos-contacto {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/*Pie de pagina*/
+footer {
+  background-color: #1e3a8a;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+/*Responsive*/
+@media (max-width: 768px) {
+  .inicio-flex {
+    flex-direction: column;
+  }
+
+  .menu a {
+    display: inline-block;
+    margin: 0.3rem;
+  }
+}
